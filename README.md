@@ -73,6 +73,7 @@
 - LLM economicus? Mapping the Behavioral Biases of LLMs via Utility Theory, *COLM’24* [[Paper](https://arxiv.org/pdf/2408.02784)]
 
 ## 📁Datasets
+- AI K-Stock Data: Free Korean stock end-of-day closes (not real-time quotes) and DART disclosures for AI agents, with no signup or API key [[Site](https://aikstockdata.com)] [[MCP](https://mcp.aikstockdata.com/mcp)] [[OpenAPI](https://aikstockdata.com/openapi.json)] [[Code](https://github.com/na77tech-creator/aikstockdata)]
 - Do We Need Domain-Specific Embedding Models? An Empirical Investigation, *Arxiv’24* [[Paper](https://arxiv.org/pdf/2409.18511v1)] [[Code](https://github.com/yixuantt/FinMTEB)]
 - FNSPID: A Comprehensive Financial News Dataset in Time Series, *KDD'24* [[Paper](https://arxiv.org/abs/2402.06698)] [[Code](https://github.com/Zdong104/FNSPID_Financial_News_Dataset)]
 - Large Language Models as Financial Data Annotators: A Study on Effectiveness and Efficiency, *COLING'24* [[Paper](https://arxiv.org/pdf/2403.18152)]
